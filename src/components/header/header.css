@@ -49,8 +49,8 @@ nav ul a:hover{
   color: #fff;
 }
 nav a.active {
-    color: #fb2c36;
-    border-bottom: 2px solid #fb2c36;
+  color: #fb2c36;
+  border-bottom: 2px solid #fb2c36;
 }
 .lsbutton{
   display: flex;
